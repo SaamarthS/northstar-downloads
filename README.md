@@ -2,9 +2,13 @@
 
 A diary that doubles as your daily plan. Write down what's on your mind, turn a line into a task, and keep your goals and vision board in view.
 
-**Free public beta · 0.3.0 · No invitation or account needed to start**
+**Free public beta · 0.3.1 · No invitation or account needed to start**
 
-[Download for Android 14+](https://github.com/SaamarthS/northstar-downloads/releases/download/v0.3.0-beta/Northstar-Beta-0.3.0.apk) &nbsp; · &nbsp; [Download for Windows](https://github.com/SaamarthS/northstar-downloads/releases/download/v0.3.0-beta/Northstar-Windows-0.3.0.zip) &nbsp; · &nbsp; [Release and checksums](https://github.com/SaamarthS/northstar-downloads/releases/tag/v0.3.0-beta)
+[Download for Android 14+](https://github.com/SaamarthS/northstar-downloads/releases/download/v0.3.1-beta/Northstar-Beta-0.3.1.apk) &nbsp; · &nbsp; [Download for Windows](https://github.com/SaamarthS/northstar-downloads/releases/download/v0.3.1-beta/Northstar-Windows-0.3.1.zip) &nbsp; · &nbsp; [Release and checksums](https://github.com/SaamarthS/northstar-downloads/releases/tag/v0.3.1-beta)
+
+**New in 0.3.1** — Open **Today → Try the 1-minute tour**. Try turning a diary line into a task without saving anything. Replay it from **Settings → Quick tour**, or **More → Quick tour** on Android.
+
+**Already on 0.3.0?** Make an encrypted backup first. On Android, install the new APK over Beta without uninstalling. On Windows, close Beta, extract the new ZIP and run the new launcher in your usual Windows and Edge profile. If the old launcher is still running, wait five minutes and try again.
 
 ![Northstar Today with a sample diary, goals, a vision board, tasks and habits](desktop.png)
 
@@ -17,9 +21,9 @@ A diary that doubles as your daily plan. Write down what's on your mind, turn a 
 The planner covers 2027 with a practice period starting December 21, 2026. You can write diary pages for other dates too. The screenshots use fictional examples.
 
 <details>
-<summary>See Today on a phone</summary>
+<summary>See Today and the new tour on a phone</summary>
 
-<img src="phone.png" width="340" alt="Phone layout with a diary and two tasks">
+<img src="phone.png" width="340" alt="Phone layout with a diary and two tasks"> <img src="quick-tour.png" width="340" alt="Quick tour showing how to turn a diary line into a plan">
 
 </details>
 
@@ -51,7 +55,7 @@ Your first diary saves locally. **Anyone with access to the unlocked app or prof
 
 **Android extras** — Under More → Phone setup you can add the Today widget, enable reminders, or connect Health Connect. Each is optional. Health Connect needs compatible fitness apps that write the selected categories. Background access is separate. Pausing stops future imports and keeps past summaries. Widgets and notifications can reveal details to people looking at your device. Availability and timing depend on Android and device settings.
 
-This is an early beta. Sync uses shared free capacity and can be delayed. Keep a backup before relying on it. Schedule import works on-device without a hosted AI service.
+This is an early beta. Try it with low-stakes entries first. Sync uses shared free capacity and can be delayed. Keep a backup before relying on it. Schedule import works on-device without a hosted AI service.
 
 ## Tell me what happened
 
